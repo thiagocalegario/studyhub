@@ -25,6 +25,19 @@ Permite organizar disciplinas, criar anotações privadas e participar de fórun
 
 ---
 
+## Estrutura do projeto
+
+```text
+studyhub/
+├── cmd/server/     # Ponto de entrada da aplicação
+├── db/             # Scripts e migrações do banco de dados
+├── internal/       # Lógica de negócio, handlers e modelos
+├── static/css/     # Arquivos de estilização
+└── web/            # Templates HTML
+```
+
+---
+
 ## Pré-requisitos
 
 - [Go 1.21+](https://golang.org/dl/)
